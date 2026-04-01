@@ -1,0 +1,109 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #e2e8f0;
+}
+
+/* Container */
+.app {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+/* Card */
+.card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(15px);
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+    animation: fadeIn 0.8s ease;
+}
+
+/* Header */
+.header {
+    text-align: center;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 34px;
+}
+
+/* Input */
+input, select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    margin: 10px 0;
+    background: #020617;
+    color: white;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg,#3b82f6,#1d4ed8);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* E-Ticket */
+.ticket {
+    background: linear-gradient(135deg,#1e293b,#0f172a);
+    border-radius: 20px;
+    padding: 25px;
+    position: relative;
+    overflow: hidden;
+}
+
+.ticket h2 {
+    margin-top: 0;
+}
+
+.ticket .row {
+    display: flex;
+    justify-content: space-between;
+    margin: 8px 0;
+}
+
+.ticket .total {
+    margin-top: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+/* Garis tiket */
+.ticket:before, .ticket:after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: #0f172a;
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.ticket:before { left: -10px; }
+.ticket:after { right: -10px; }
+
+/* Animasi */
+@keyframes fadeIn {
+    from {opacity:0; transform:translateY(20px);}
+    to {opacity:1; transform:translateY(0);}
+}
